@@ -14,4 +14,4 @@ class mood(models.Model):
     songSelected = models.TextField(blank=True)
 
     def __str__(self):
-        return f"{self.moodCategory}: {self.songSelected[:40]}..."
+        return f"{self.songSelected[:40]}..."
