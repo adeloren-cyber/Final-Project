@@ -1,0 +1,19 @@
+{
+  "features": {
+    "ghcr.io/devcontainer-community/devcontainer-features/add-script:1": {
+      "version": "1.1.2",
+      "resolved": "ghcr.io/devcontainer-community/devcontainer-features/add-script@sha256:3947dbf309cee2b9d662b97d40e30350828891ac0939b28521f8c4ad093174bb",
+      "integrity": "sha256:3947dbf309cee2b9d662b97d40e30350828891ac0939b28521f8c4ad093174bb"
+    },
+    "ghcr.io/devcontainer-config/features/dot-config:5": {
+      "version": "5.0.1",
+      "resolved": "ghcr.io/devcontainer-config/features/dot-config@sha256:2b783f72ff53c6ddbda190b0ece76dd3fcec90ea662c72fd9cd52008d03f90b8",
+      "integrity": "sha256:2b783f72ff53c6ddbda190b0ece76dd3fcec90ea662c72fd9cd52008d03f90b8"
+    },
+    "ghcr.io/stuartleeks/dev-container-features/add-host:1": {
+      "version": "1.0.3",
+      "resolved": "ghcr.io/stuartleeks/dev-container-features/add-host@sha256:894fb04ebf9ad7e1aaf393bf49767160a9de91d8e28fc10d033429ed457c59e5",
+      "integrity": "sha256:894fb04ebf9ad7e1aaf393bf49767160a9de91d8e28fc10d033429ed457c59e5"
+    }
+  }
+}
