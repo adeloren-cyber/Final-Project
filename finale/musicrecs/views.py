@@ -21,8 +21,8 @@ def songs_chart(request):
         .order_by("moodCategory")
     )
     chart_data = {
-        "labels": [row["moodCategory"].isoformat() for row in rows],
-        "count": [row["Total"] for row in rows],
+        "labels": [row["moodCategory"] for row in rows],
+        "counts": [row["Total"] for row in rows],
     }
     return render(request, "songs_chart.html", {"chart_data": chart_data})
 

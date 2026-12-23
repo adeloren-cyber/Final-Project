@@ -1,16 +1,18 @@
 from django.test import TestCase
-from  models import song_input, mood
-from views import export, songs_chart
+from  models import song_input
 from django.db.models import Count
-
-
+import pytest 
+@pytest.mark.django_db
 def test_song_date():
-    assert song_input.length == 3 
+    song_input.objects.create(dateAdded='12-23/26', songAdded = 'White Christmas', moodCategory = 'Holiday')
+    assert song_input.objects.count() == 1
+@pytest.mark.django_db
+def test_chart_view(load):
+    response = load.get("/chart/")
+    assert response.status.code == 200
+@pytest.mark.django_db
+def test_excel_export(file): 
+    response = file.get("/export/")
+    assert response.status.code ==200
+    assert ".xlsx" in response["Content-Disposition"]
 
-def chart_test():
-    assert songs_chart("count") == Count("id")
-
-def excel_export(): 
-    assert export.type == '.xlsx'
-
-# Create your tests here.

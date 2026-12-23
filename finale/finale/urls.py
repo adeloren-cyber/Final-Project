@@ -22,6 +22,6 @@ from musicrecs import views
 urlpatterns = [
    path("admin/", admin.site.urls),
    path("", include("musicrecs.urls")),
-   path("export/", views.export_songs, name="export_songs"),
+   path("export/", views.export, name="export_songs"),
 ]
 
