@@ -31,9 +31,9 @@ def export(request):
     workbook = Workbook()
     worksheet = workbook.active
     worksheet.title = 'Songs per Mood'
-    worksheet.append(["Song", "Mood", "Date"])
+    worksheet.append(["ID", "Date Added", "Song", "Mood",])
     for entry in song_queryset: 
-        worksheet.append([entry.songAdded, entry.moodCategory, entry.dateAdded])
+        worksheet.append([entry.id, entry.dateAdded, entry.songAdded, entry.moodCategory])
 
     response = HttpResponse(content_type='application/vnd.openxmlformats-officedocument.spreadsheetml.sheet')
     response['Content-Disposition'] = 'attachment; filename="songlist.xlsx"'
