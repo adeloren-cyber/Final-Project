@@ -17,9 +17,11 @@ Including another URLconf
 
 from django.contrib import admin
 from django.urls import path, include
+from musicrecs import views 
 
 urlpatterns = [
    path("admin/", admin.site.urls),
    path("", include("musicrecs.urls")),
+   path("export/", views.export_songs, name="export_songs"),
 ]
 
